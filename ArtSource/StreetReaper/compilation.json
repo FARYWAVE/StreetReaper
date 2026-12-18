@@ -1,0 +1,8 @@
+{
+  "fingerprint": "bf028ef91110963650004a0c7181b8973a3974ac8de3721dc581a70a8906e2b6",
+  "passed": true,
+  "assemblies": {
+    "GameRuntime": true,
+    "GameEditor": true
+  }
+}

@@ -1,0 +1,7 @@
+PASS: Unity Play Mode regression checks
+Body/weapon facing: 2 opposing direction cases passed
+Aim direction: 152 native transform cases passed
+Health HUD: 20 segments, 4 empty after 2 damage; text matches health
+Audio: 15 clips imported; pistol SFX and 2 ambience loops playing
+Props: 64 bodies; 1076 samples; 0 body/sprite changes; 48/48 effects animated
+Player loop: 1076 frames advanced

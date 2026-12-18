@@ -1,0 +1,110 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD.uss?fileID=7433441132597879392&amp;guid=12e64865533f1bf4a890668931820560&amp;type=3#HUD" />
+    <ui:VisualElement name="HudRoot" picking-mode="Ignore" class="hud">
+        <ui:VisualElement name="DamageFlash" picking-mode="Ignore" class="damage-flash" />
+        <ui:VisualElement name="RunHud" picking-mode="Ignore" class="top-row">
+            <ui:VisualElement picking-mode="Ignore" class="status">
+                <ui:VisualElement picking-mode="Ignore" class="vitals">
+                    <ui:Image name="Portrait" picking-mode="Ignore" class="portrait" />
+                    <ui:VisualElement picking-mode="Ignore" class="vital-bars">
+                        <ui:VisualElement picking-mode="Ignore" class="health-frame">
+                            <ui:VisualElement name="HealthSegments" picking-mode="Ignore" class="health-segments" />
+                        </ui:VisualElement>
+                        <ui:VisualElement picking-mode="Ignore" class="vital-footer">
+                            <ui:VisualElement name="SlidePip0" picking-mode="Ignore" class="slide-pip" />
+                            <ui:VisualElement name="SlidePip1" picking-mode="Ignore" class="slide-pip" />
+                            <ui:VisualElement name="SlidePip2" picking-mode="Ignore" class="slide-pip" />
+                            <ui:Label name="HealthLabel" text="10 / 10" picking-mode="Ignore" class="health-text" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement picking-mode="Ignore" class="counters">
+                    <ui:Label text="КОМБО" picking-mode="Ignore" class="counter-caption" />
+                    <ui:Label name="ComboLabel" text="0" picking-mode="Ignore" class="combo-value" style="font-size: 18px;" />
+                    <ui:Label text="УБИЙСТВА" picking-mode="Ignore" class="counter-caption" />
+                    <ui:Label name="KillsLabel" text="0" picking-mode="Ignore" class="kill-value" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement picking-mode="Ignore" class="run-info">
+                <ui:Button name="QuickRestartButton" class="quick-restart">
+                    <ui:Label text="БЫСТРЫЙ РЕСТАРТ" picking-mode="Ignore" class="restart-caption" />
+                    <ui:Label text="R" picking-mode="Ignore" class="keycap" />
+                </ui:Button>
+                <ui:Label name="TimerLabel" text="ЗАБЕГ / 00:00" picking-mode="Ignore" class="timer" />
+                <ui:Label name="RunSoulsLabel" text="ДУШИ  0" picking-mode="Ignore" class="run-souls" />
+            </ui:VisualElement>
+            <ui:VisualElement name="WeaponPanel" picking-mode="Ignore" class="weapon-panel">
+                <ui:VisualElement picking-mode="Ignore" class="weapon-top">
+                    <ui:VisualElement picking-mode="Ignore" class="weapon-ready">
+                        <ui:VisualElement picking-mode="Ignore" class="charge-pip" />
+                        <ui:VisualElement picking-mode="Ignore" class="charge-pip" />
+                        <ui:Label text="∞" picking-mode="Ignore" class="infinity" />
+                    </ui:VisualElement>
+                    <ui:VisualElement picking-mode="Ignore" class="weapon-icon" />
+                </ui:VisualElement>
+                <ui:Label name="WeaponName" text="1 / ПИСТОЛЕТ" picking-mode="Ignore" class="weapon-name" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="RestartHintContainer" text="A/D  ХОД    SPACE  ПРЫЖОК    SHIFT  ПОДКАТ    1/2  ОРУЖИЕ    I  АЛТАРЬ    ESC  ПАУЗА" picking-mode="Ignore" class="controls" />
+        <ui:Label name="StartPrompt" text="НАЖМИТЕ A / D, ПРОБЕЛ ИЛИ КНОПКУ МЫШИ" picking-mode="Ignore" class="start-prompt is-hidden" />
+        <ui:Label name="TerminalPrompt" text="[E]  ПЕРК" picking-mode="Ignore" class="terminal-prompt is-hidden" />
+        <ui:VisualElement name="PauseScreen" class="menu-shell is-hidden">
+            <ui:VisualElement class="menu-card">
+                <ui:Label text="ПАУЗА" class="menu-title" />
+                <ui:Button name="ResumeButton" text="ПРОДОЛЖИТЬ" class="menu-button menu-primary" />
+                <ui:Button name="PauseRestartButton" text="РЕСТАРТ" class="menu-button" />
+                <ui:Button name="BestiaryButton" text="БЕСТИАРИЙ" class="menu-button menu-primary" />
+                <ui:Button name="MainMenuButton" text="ГЛАВНОЕ МЕНЮ" class="menu-button menu-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="DeathScreen" class="death-screen is-hidden">
+            <ui:VisualElement class="death-card">
+                <ui:Label text="STREET REAPER" class="death-eyebrow" />
+                <ui:Label text="СИГНАЛ ПОТЕРЯН" class="death-title" />
+                <ui:Label name="DeathStats" class="death-stats" />
+                <ui:Label name="SoulsLabel" class="death-bank" />
+                <ui:Button name="RestartButton" text="[R]  НОВЫЙ ЗАБЕГ" class="restart-button" />
+                <ui:Button name="DeathAltarButton" text="ПРОКАЧКА" class="restart-button" />
+                <ui:Button name="DeathMenuButton" text="ГЛАВНОЕ МЕНЮ" class="restart-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="MainMenu" class="menu-shell is-hidden">
+            <ui:VisualElement picking-mode="Ignore" class="menu-backdrop menu-city" />
+            <ui:VisualElement picking-mode="Ignore" class="menu-backdrop menu-industry" />
+            <ui:VisualElement picking-mode="Ignore" class="menu-backdrop menu-cables" />
+            <ui:VisualElement picking-mode="Ignore" class="menu-shade" />
+            <ui:VisualElement class="menu-card main-card">
+                <ui:Label text="ДОСТУП К ТЕРМИНАЛУ" picking-mode="Ignore" class="main-eyebrow" />
+                <ui:Label text="STREET REAPER" class="menu-title" />
+                <ui:Button name="PlayButton" text="ИГРАТЬ" enable-rich-text="true" class="menu-button menu-primary" />
+                <ui:Button name="MainAltarButton" text="ПРОКАЧКА" class="menu-button" />
+                <ui:Button name="MainBestiaryButton" text="БЕСТИАРИЙ" class="menu-button" />
+                <ui:Button name="ExitButton" text="ВЫХОД" class="menu-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="AltarScreen" class="menu-shell is-hidden">
+            <ui:VisualElement class="menu-card altar-card">
+                <ui:Label text="Прокачка" class="menu-title" />
+                <ui:Label name="TotalSoulsLabel" class="menu-meta" />
+                <ui:ScrollView name="UpgradeList" horizontal-scroller-visibility="Hidden" class="upgrade-list" />
+                <ui:Label text="ЭФФЕКТЫ ПОКУПОК СОХРАНЯЮТСЯ МЕЖДУ ЗАБЕГАМИ" class="menu-foot" />
+                <ui:Button name="AltarBackButton" text="НАЗАД" class="menu-button menu-back" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="BestiaryScreen" class="menu-shell is-hidden">
+            <ui:VisualElement class="menu-card">
+                <ui:Label text="Бестиарий" class="menu-title" />
+                <ui:ScrollView name="BestiaryList" horizontal-scroller-visibility="Hidden" class="bestiary-list" />
+                <ui:Button name="BestiaryBackButton" text="НАЗАД" class="menu-button menu-back" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="PerkScreen" class="menu-shell is-hidden">
+            <ui:VisualElement name="VisualElement" class="menu-card perk-card">
+                <ui:Label text="ТЕРМИНАЛ / ВЫБЕРИТЕ 1 ПЕРК" class="menu-title" />
+                <ui:Button name="PerkChoice0" class="menu-button perk-choice" />
+                <ui:Button name="PerkChoice1" class="menu-button perk-choice" />
+                <ui:Button name="PerkChoice2" class="menu-button perk-choice" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

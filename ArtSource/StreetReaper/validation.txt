@@ -1,0 +1,5 @@
+Unity 6000.0.39f1
+PASS: 6 RGBA sheets, 96 slices, Point filtering, no mipmaps
+PASS: body animation sprite references
+PASS: 24 aim cases (3 actors x 8 directions), moving muzzle
+PASS: 6 unit-scale 20-unit modular chunks, consistent floor joins

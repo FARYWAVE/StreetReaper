@@ -1,0 +1,97 @@
+:root { --ink: rgba(5, 10, 22, 0.92); --cyan: #59f2e8; --red: #f14b58; --soul: #ffcf77; }
+.hud { position: absolute; left: 0; right: 0; top: 0; bottom: 0; color: #eef5e9; -unity-font-definition: url("project://database/Assets/UI/Fonts/PixelFont.asset"); letter-spacing: 0; -unity-text-outline-color: #060b18; -unity-text-outline-width: 1px; }
+.top-row { position: absolute; left: 28px; right: 28px; top: 24px; flex-direction: row; justify-content: space-between; align-items: flex-start; }
+.status { width: 356px; }
+.vitals { flex-direction: row; align-items: flex-start; }
+.portrait { width: 62px; height: 62px; flex-shrink: 0; border-width: 2px; border-color: #5e8f9c; background-color: #15182c; }
+.vital-bars { flex-grow: 1; margin-left: 8px; }
+.health-frame { height: 28px; border-width: 2px; border-color: #608e99; background-color: var(--ink); padding: 3px; }
+.health-segments { flex-grow: 1; flex-direction: row; }
+.health-pip { flex-grow: 1; margin-right: 2px; background-color: var(--red); border-top-width: 2px; border-top-color: #ff9290; border-bottom-width: 2px; border-bottom-color: #a82343; }
+.health-pip.is-empty { background-color: #202332; border-top-color: #293343; border-bottom-color: #131c2a; }
+.vital-footer { margin-top: 5px; flex-direction: row; align-items: center; }
+.slide-pip { width: 40px; height: 8px; margin-right: 5px; background-color: var(--cyan); border-bottom-width: 2px; border-bottom-color: #258a99; }
+.slide-pip.is-empty { background-color: #1b3949; border-bottom-color: #172d40; }
+.health-text { flex-grow: 1; font-size: 11px; color: #b8cece; -unity-text-align: middle-right; }
+.counters { flex-direction: row; margin-left: 70px; margin-top: 5px; align-items: center; }
+.counter-caption { font-size: 12px; color: #b4c5ca; margin-right: 7px; }
+.combo-value { color: var(--red); font-size: 24px; margin-right: 22px; }
+.kill-value { font-size: 18px; }
+.run-info { position: absolute; left: 50%; margin-left: -130px; align-items: center; width: 260px; }
+.quick-restart { height: 38px; flex-direction: row; align-items: center; padding-left: 12px; padding-right: 6px; margin: 0; border-width: 0; border-radius: 0; background-color: var(--ink); color: #e6e8d7; font-size: 10px; }
+.quick-restart:hover { background-color: #172839; }
+.restart-caption { margin-right: 10px; }
+.keycap { width: 26px; height: 28px; color: #1d2531; background-color: #ccd1c9; border-width: 2px; border-top-color: #f1f2dd; border-left-color: #eef0db; border-bottom-color: #646e7b; border-right-color: #646e7b; font-size: 19px; -unity-text-outline-width: 0; -unity-text-align: middle-center; }
+.timer { margin-top: 7px; font-size: 10px; color: #b4cad2; }
+.run-souls { margin-top: 6px; padding: 3px 8px; font-size: 11px; color: var(--soul); background-color: var(--ink); }
+.weapon-panel { width: 180px; height: 76px; background-color: var(--ink); border-top-width: 2px; border-top-color: #244c5b; padding: 8px 10px; }
+.weapon-top { flex-direction: row; align-items: center; justify-content: space-between; }
+.weapon-ready { flex-direction: row; }
+.charge-pip { width: 5px; height: 23px; margin-right: 5px; background-color: var(--cyan); }
+.weapon-panel.is-cooling .charge-pip { background-color: #275360; }
+.infinity { font-size: 22px; color: var(--cyan); margin-left: 3px; }
+.weapon-icon { width: 105px; height: 35px; background-image: url("project://database/Assets/Art/Sprites/Frames/Weapons/Pistol_00.png"); background-size: 128px 128px; background-position: center; }
+.weapon-panel.is-melee .weapon-icon { background-image: url("project://database/Assets/UI/Icons/Blade.png"); background-size: 38px 38px; }
+.weapon-panel.is-melee .infinity { visibility: hidden; }
+.weapon-name { margin-top: 4px; font-size: 10px; color: var(--cyan); -unity-text-align: middle-right; }
+.controls { position: absolute; left: 28px; bottom: 20px; font-size: 10px; color: #9db2ba; background-color: rgba(5, 10, 22, 0.65); padding: 6px 10px; }
+.terminal-prompt { position: absolute; bottom: 52px; align-self: center; padding: 8px 12px; border-width: 1px; border-color: #488c99; background-color: var(--ink); color: var(--cyan); font-size: 12px; }
+.damage-flash { position: absolute; left: 0; right: -1px; top: 0; bottom: 0; border-width: 0; border-color: rgba(241, 75, 88, 0.6); }
+.damage-flash.is-hit { border-width: 7px; }
+.death-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(3, 6, 18, 0.86); }
+.death-card { width: 430px; max-width: 94%; padding: 30px; background-color: #090e1d; border-top-width: 3px; border-top-color: var(--red); align-items: center; }
+.death-eyebrow { color: var(--cyan); font-size: 9px; margin-bottom: 12px; }
+.death-title { font-size: 24px; color: var(--red); }
+.death-stats { font-size: 13px; color: #b7c9cf; margin-top: 16px; margin-bottom: 20px; }
+.restart-button { align-self: stretch; height: 48px; border-width: 1px; border-color: #488c99; border-radius: 0; background-color: #11343f; color: var(--cyan); font-size: 11px; }
+.restart-button:hover { background-color: #1a535d; }
+.start-prompt { position: absolute; align-self: center; top: 45%; color: var(--cyan); background-color: var(--ink); border-width: 1px; border-color: #488c99; padding: 16px 22px; font-size: 14px; -unity-text-align: middle-center; }
+.menu-shell { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(3, 6, 18, 0.88); }
+.menu-backdrop, .menu-shade { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.menu-backdrop { background-size: cover; background-position: center; translate: 0% 0%; scale: 1.09 1.09; transition-property: translate, scale, opacity; transition-duration: 7s; transition-timing-function: ease-in-out; }
+.menu-city { background-image: url("project://database/Assets/Art/Sprites/Parallax/City.png"); opacity: .8; }
+.menu-industry { background-image: url("project://database/Assets/Art/Sprites/Parallax/Industry.png"); opacity: .72; }
+.menu-cables { background-image: url("project://database/Assets/Art/Sprites/Parallax/Cables.png"); opacity: .57; }
+.is-drifting .menu-city { translate: 1% -1%; scale: 1.13 1.13; opacity: .97; }
+.is-drifting .menu-industry { translate: -2% 1%; }
+.is-drifting .menu-cables { translate: -3% 2%; opacity: .76; }
+.menu-shade { background-color: rgba(7, 10, 23, .52); }
+.menu-card { width: 520px; max-width: 94%; max-height: 92%; padding: 24px; background-color: #090e1d; border-top-width: 3px; border-top-color: var(--cyan); }
+.main-card { width: 400px; background-color: rgba(10, 15, 30, .93); border-left-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-color: #32475a; border-right-color: #32475a; border-bottom-color: #32475a; }
+.main-eyebrow { color: var(--soul); font-size: 9px; margin-bottom: 9px; }
+.altar-card { border-top-color: var(--soul); }
+.perk-card { width: 640px; }
+.menu-title { color: var(--cyan); font-size: 20px; margin-bottom: 12px; white-space: normal; }
+.menu-meta { color: var(--soul); font-size: 11px; margin-bottom: 12px; }
+.menu-foot { color: #9db2ba; font-size: 9px; margin-top: 8px; white-space: normal; }
+.menu-button { margin: 4px 0; min-height: 36px; padding: 8px 12px; border-width: 1px; border-color: #488c99; border-radius: 0; background-color: #11343f; color: var(--cyan); font-size: 11px; white-space: normal; scale: 1 1; transition-property: background-color, border-color, scale; transition-duration: .14s; transition-timing-function: ease-out; }
+.menu-button:hover, .menu-button:focus { background-color: #1a535d; border-color: var(--cyan); scale: 1.015 1.015; }
+.menu-button:active { background-color: #245c63; scale: .975 .975; }
+.menu-button:disabled { border-color: #4d4750; background-color: #242631; color: #b0a9a7; }
+.menu-primary { min-height: 46px; }
+.menu-back { margin-top: 12px; }
+.upgrade-list, .bestiary-list { min-height: 0; flex-shrink: 1; }
+.upgrade-row, .enemy-entry { flex-direction: row; align-items: center; justify-content: space-between; padding: 7px 8px; margin-bottom: 5px; border-left-width: 2px; border-left-color: #3e6677; background-color: #11192a; }
+.upgrade-icon { flex-shrink: 0; width: 40px; height: 40px; min-width: 40px; min-height: 40px; margin-right: 10px; background-color: #192638; background-position: center; background-repeat: no-repeat; background-size: contain; }
+.health-icon { background-image: url("project://database/Assets/UI/Icons/Health.png"); }
+.damage-icon { background-image: url("project://database/Assets/UI/Icons/Damage.png"); }
+.magnet-icon { background-image: url("project://database/Assets/UI/Icons/Magnet.png"); }
+.slide-icon { background-image: url("project://database/Assets/UI/Icons/Slide.png"); }
+.upgrade-details { flex-grow: 1; flex-shrink: 1; }
+.upgrade-name { font-size: 11px; white-space: normal; }
+.upgrade-bonus { color: #92aaad; font-size: 8px; margin-top: 3px; }
+.upgrade-progress { flex-shrink: 0; min-width: 55px; align-items: center; margin-left: 5px; margin-right: 8px; }
+.upgrade-level { color: var(--cyan); font-size: 10px; }
+.upgrade-track { flex-direction: row; justify-content: center; margin-top: 2px; }
+.upgrade-pip { width: 6px; height: 4px; margin-left: 2px; margin-right: 2px; background-color: #2a3d54; }
+.upgrade-pip.is-filled { background-color: var(--cyan); }
+.upgrade-buy { flex-shrink: 0; min-width: 80px; color: var(--soul); }
+.enemy-portrait { width: 50px; height: 50px; flex-shrink: 0; background-color: #1b2030; border-width: 1px; border-color: #436471; }
+.enemy-entry.is-locked .enemy-portrait { opacity: .15; }
+.enemy-copy { flex-grow: 1; flex-shrink: 1; margin-left: 10px; }
+.enemy-name { color: var(--cyan); font-size: 12px; }
+.enemy-stats, .enemy-tip { color: #b8cbcf; font-size: 9px; white-space: normal; }
+.enemy-tip { margin-top: 4px; color: #a8a39e; }
+.perk-choice { min-height: 54px; }
+.death-bank { align-self: center; margin-bottom: 12px; color: var(--soul); font-size: 12px; }
+.is-hidden { display: none; }
